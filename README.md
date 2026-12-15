@@ -2,21 +2,23 @@
 
 Alternative keybindings for Omarchy, layered on top of the defaults.
 
-## Target machine
+## What it is made for
 
-Made for and tested on one laptop. Key positions and device names below are
-specific to it.
-
-- Built-in keyboard, seen by Hyprland as `at-translated-set-2-keyboard`
-- Layouts `us,ru`, xkb options `omarchy:shift_caps_compose,grp:alts_toggle`
-- Recorded 2026-11-29
+A laptop keyboard used by touch: a modifier and its key go on opposite hands.
+The bindings name the built-in keyboard as Hyprland sees it on most laptops
+(`at-translated-set-2-keyboard`); take the name of yours from
+`hyprctl devices`.
 
 ## Install
 
-Add this line to `~/.config/hypr/bindings.lua`:
+Clone the repository, then add the line below to `~/.config/hypr/bindings.lua`:
+
+```bash
+git clone https://github.com/praxis-dev/omarchy-keybindings ~/.local/share/omarchy-keybindings
+```
 
 ```lua
-dofile(os.getenv("HOME") .. "/Work/taomarchy/omarchy-keybindings/bindings.lua")
+dofile(os.getenv("HOME") .. "/.local/share/omarchy-keybindings/bindings.lua")
 ```
 
 Then apply and check:
