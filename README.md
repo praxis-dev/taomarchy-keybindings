@@ -1,4 +1,4 @@
-# omarchy-keybindings
+# taomarchy-keybindings
 
 Alternative keybindings for Omarchy, layered on top of the defaults.
 
@@ -14,11 +14,11 @@ The bindings name the built-in keyboard as Hyprland sees it on most laptops
 Clone the repository, then add the line below to `~/.config/hypr/bindings.lua`:
 
 ```bash
-git clone https://github.com/praxis-dev/omarchy-keybindings ~/.local/share/omarchy-keybindings
+git clone https://github.com/praxis-dev/taomarchy-keybindings ~/.local/share/taomarchy-keybindings
 ```
 
 ```lua
-dofile(os.getenv("HOME") .. "/.local/share/omarchy-keybindings/bindings.lua")
+dofile(os.getenv("HOME") .. "/.local/share/taomarchy-keybindings/bindings.lua")
 ```
 
 Then apply and check:
